@@ -1,3 +1,8 @@
+---
+name: flutter-ci-cd
+description: "Use when setting up or maintaining GitHub Actions CI/CD for a Flutter Android project with rolling nightly split-APK releases."
+---
+
 # Flutter CI/CD — Nightly APK Builds
 
 ## Overview
